@@ -2,7 +2,11 @@ import Link from 'next/link';
 import PujaMapEmbed from '@/components/PujaMapEmbed';
 import ShareBar from '@/components/ShareBar';
 
-export const metadata = { title: 'ম্যাপ' };
+export const metadata = {
+  title: 'চট্টগ্রাম পূজা ম্যাপ — পূজামণ্ডপের লোকেশন',
+  description: 'ম্যাপে চট্টগ্রামের সব পূজামণ্ডপের লোকেশন — মহানগর, উত্তর ও দক্ষিণ চট্টগ্রাম। Chattogram Puja Map: Durga Puja pandal locations on the map.',
+  alternates: { canonical: '/map' },
+};
 export const dynamic = 'force-dynamic';
 
 export default function MapPage() {
