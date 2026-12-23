@@ -10,6 +10,7 @@ import { createClient } from '@/lib/supabase/server';
 import type { MandapaComment } from '@/lib/types';
 
 // কমেন্ট সবসময় তাজা দেখাতে (ও অ্যাডমিন চিনতে) পাতাটি প্রতিবার তৈরি হয়।
+export const metadata = { alternates: { canonical: '/' } };
 export const dynamic = 'force-dynamic';
 
 export default async function Home() {
