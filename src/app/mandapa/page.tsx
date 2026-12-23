@@ -7,7 +7,11 @@ import { REGION_LABEL, REGION_ORDER, regionOf, splitArea, type RegionKey } from 
 import type { Mandapa } from '@/lib/types';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'পূজামণ্ডপ' };
+export const metadata = {
+  title: 'পূজামণ্ডপের তালিকা — চট্টগ্রাম পূজা',
+  description: 'চট্টগ্রামের সব পূজামণ্ডপের তালিকা, ঠিকানা ও এলাকা অনুযায়ী খুঁজুন। List of Durga Puja pandals in Chattogram with addresses.',
+  alternates: { canonical: '/mandapa' },
+};
 
 const NO_THANA = '-'; // থানা জানা নেই এমন মণ্ডপের লিংক-চিহ্ন
 
