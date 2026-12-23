@@ -1,7 +1,11 @@
 import Rich from '@/components/Rich';
 import { SCHEDULE_HEADERS as H, SCHEDULE_ROWS } from '@/lib/pujaSchedule';
 
-export const metadata = { title: 'সময়সূচি' };
+export const metadata = {
+  title: 'দুর্গাপূজার সময়সূচি — চট্টগ্রাম',
+  description: 'চট্টগ্রামে দুর্গাপূজার সময়সূচি — মহালয়া, ষষ্ঠী, সপ্তমী, অষ্টমী, নবমী ও বিজয়া দশমী। Durga Puja schedule in Chattogram.',
+  alternates: { canonical: '/schedule' },
+};
 
 function SectionHead({ title, badge }: { title: string; badge: string }) {
   return (
