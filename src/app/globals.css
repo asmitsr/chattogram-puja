@@ -1255,22 +1255,3 @@ input.sr-only:focus-visible + .cm-photo-btn {
   color: #fff;
   font-size: 0.9rem;
 }
-
-/* ২০২৭ নির্ঘণ্ট — একই মেরুন/গোলাপি/অ্যাম্বার রং */
-.pd27-tools { margin-top: 0.9rem; }
-.pd27-search { width: 100%; box-sizing: border-box; padding: 0.6rem 0.8rem; border: 1.5px solid var(--pd-amber); background: #fff; color: var(--pd-ink); font-size: 1rem; line-height: 1.6; border-radius: 8px; }
-.pd27-search:focus { outline: 2px solid var(--pd-rose); outline-offset: 1px; }
-.pd27-months { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
-.pd27-months button { border: 1px solid var(--pd-amber); background: var(--pd-amber50); color: var(--pd-maroon); font-weight: 700; font-size: 0.85rem; line-height: 1.6; padding: 0.25rem 0.7rem; border-radius: 999px; cursor: pointer; }
-.pd27-months button.on { background: var(--pd-rose); border-color: var(--pd-rose); color: #fff; }
-.pd27-grid { list-style: none; margin: 0.9rem 0 0; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: 1fr; }
-@media (min-width: 640px) { .pd27-grid { grid-template-columns: 1fr 1fr; } }
-.pd27-card { border: 1px solid var(--pd-grey); border-left: 5px solid var(--pd-red); background: var(--pd-red50); padding: 0.7rem 0.85rem; overflow-wrap: anywhere; }
-.pd27-ek { background: var(--pd-amber50); border-left-color: var(--pd-amber); }
-.pd27-top { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; justify-content: space-between; }
-.pd27-date { background: var(--pd-rose); color: #fff; font-weight: 700; font-size: 0.9rem; line-height: 1.6; padding: 0.1rem 0.6rem; border-radius: 999px; }
-.pd27-count { background: var(--pd-amber100); border: 1px solid var(--pd-amber); color: var(--pd-maroon); font-weight: 700; font-size: 0.8rem; line-height: 1.6; padding: 0.1rem 0.55rem; border-radius: 999px; }
-.pd27-card h3 { color: var(--pd-rose); font-size: 1.05rem; line-height: 1.6; margin-top: 0.45rem; }
-.pd27-card p { font-size: 0.92rem; line-height: 1.75; }
-.pd27-tithi { color: #44403c; }
-.pd27-note { color: var(--pd-red); font-weight: 700; }
